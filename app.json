@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "GYM-UVG",
+    "slug": "GYM-UVG",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gymuvg.app"
+    },
+    "android": {
+      "language": "kotlin",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "package": "com.gymuvg.app",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "firebaseApiKey": "AIzaSyAv-1o65HJ-Lb6UewUCESb8hCRNbFz2bh4",
+      "firebaseAuthDomain": "gym-uvg-6da42.firebaseapp.com",
+      "firebaseProjectId": "gym-uvg-6da42",
+      "firebaseStorageBucket": "gym-uvg-6da42.appspot.com",
+      "firebaseMessagingSenderId": "35164575581",
+      "firebaseAppId": "1:35164575581:web:REEMPLAZA_ESTE_HASH",
+      "eas": {
+        "projectId": "3c2ed290-9db0-4daf-8941-5ac37165c5c7"
+      }
+    }
+  }
+}
